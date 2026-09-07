@@ -4,7 +4,7 @@ int main()
     int num,sum=0,count=1;
     do
     {
-        printf("Enter anumber: ");
+        printf("Enter a number: ");
     
         scanf("%d",&num);
         sum+=num;

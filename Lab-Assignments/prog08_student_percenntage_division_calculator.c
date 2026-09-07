@@ -1,7 +1,8 @@
 #include<stdio.h>
 int main()
 {
-    int english, hindi, maths, physics, chemistry,percentage;
+    int english, hindi, maths, physics, chemistry;
+    float percentage;
     printf("Enter marks of English: ");
     scanf("%d", &english);
     printf("Enter marks of Hindi: ");
@@ -12,7 +13,8 @@ int main()
     scanf("%d", &physics);
     printf("Enter marks of Chemistry: ");
     scanf("%d", &chemistry);
-    percentage = (english + hindi + maths + physics + chemistry) / 5;
+    percentage = (float)(english + hindi + maths + physics + chemistry) / 5;
+    printf("Percentage: %.2f\n", percentage);
     if(percentage >= 70)
         printf("Division: A");
     else if(percentage <70 && percentage >= 50)
